@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>Pokemon Team Selector</title>
+		<link rel="stylesheet" href="MyStyles.css">
+		<script src="script.js">
+		</script>
+	</head>
+	
+	
+	<body>
+		<h1>Pokemon Team Selector</h1>
+		<section>
+			<p>Welcome to Leo's Pokemon Team Selector! Here you will search for a pokemon. If there is a valid result,
+				you will be able to see their Name, Sprite, Cry, and Move set. If you are happy with the pokemon
+				you have found, you can add it to your team! You can only have up to 6 pokemon on you team,
+				so choose wisely!
+			</p>
+		</section>
+		
+		<div id="searchSection">
+
+			<input type="text" id="pokemonName" placeholder="Enter Pokemon Name">
+			<button onClick="fetchData()">Search</button>
+			<br>
+		</div>
+
+		<div id="pokemonPicture">
+			<img src="missingNo.png" alt="Pokemon Sprite" id="pokemonSprite">
+	
+		</div>
+
+		<div id="pokemonCry">
+			<audio controls id="pokemonCryAudio">
+				<source src="" type="audio/mpeg">
+			</audio>
+		</div>
+
+	<form>
+		<div id="moveSection">
+			<select name="move1" id="moveList1">
+			<option value="defaultOption" selected disabled> --Select a Move--</option>
+			</select>
+
+			<select name="move2" id="moveList2">
+			<option value="defaultOption" selected disabled> --Select a Move--</option>
+			</select>
+
+			<select name="move3" id="moveList3">
+			<option value="defaultOption" selected disabled> --Select a Move--</option>
+			</select>
+
+			<select name="move4" id="moveList4">
+			<option value="defaultOption" selected disabled> --Select a Move--</option>
+			</select>
+			<button type="button" onClick="addToTeam()">Add to Team</button>
+		</div>
+	</form>
+		
+	<div id="teamListContainer">
+		<h2>My Team</h2><br>
+		<ul id="teamList"></ul>
+	</div>
+	
+	</body>
+</html>

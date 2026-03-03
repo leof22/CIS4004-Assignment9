@@ -1,0 +1,62 @@
+h1{
+    text-align: center;
+}
+
+section{
+    margin: 20px;
+}
+
+#searchSection{
+    display:flex;
+    justify-content: center;
+}
+
+#pokemonPicture{
+    display: flex;
+    justify-content: center;
+}
+
+#pokemonSprite{
+    width: 20%;
+    height: 20%
+}
+
+#pokemonCry{
+    display: flex;
+    justify-content: center;
+}
+
+#moveSection{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#moveSection button{
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#moveList1, #moveList2, #moveList3, #moveList4{
+    width: 45%;
+    margin: 10px;
+}
+
+
+#teamListContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#teamListContainter h2{
+    width: 100%;
+    text-align: center;
+}
+
+li{
+    list-style-type: circle;
+    margin: 5px;
+
+}
